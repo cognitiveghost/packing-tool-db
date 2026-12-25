@@ -6,5 +6,5 @@ pandas~=3.1.2
 openpyxl~=3.1.5
 
 # Supabase fork (shared/store_supabase.py, shared/db_auth.py); same pins as shopify-fulfillment-tool-db
-supabase==2.34.1
+supabase==2.34.3
 keyring==25.7.0
